@@ -1,5 +1,5 @@
 # 💫 About Me:
-I'm currently working on frontend development<br>I am in 8th Grade<br>I like robotics <br>I also have experience with arduino and esp<br>I Also know C++ And JAVA<br>Currently learning backend
+I'm currently working on frontend development<br>I am in 10th Grade<br>I like robotics <br>I also have experience with arduino and esp<br>I Also know C++ And JAVA<br>Currently learning backend
 
 
 ## 🌐 Socials:
